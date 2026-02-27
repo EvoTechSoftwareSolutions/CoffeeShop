@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-padding-top: 4rem;
+  scroll-behavior: smooth;
+  list-style: none;
+  text-decoration: none;
+  
+  
+}
+
+
+
+:root{
+  --primary-color: #B45309;
+    
+}
+body {
+    background-color: #fff8f0;
+    color: #333;
+    line-height: 1.6;
+    text-decoration: none;
+}

@@ -1,0 +1,118 @@
+/* FOOTER */
+.footer {
+    background: #1a120b;
+    color: #ddd;
+    padding: 70px 8% 30px;
+}
+
+/* CONTAINER */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* COLUMN */
+.footer-col {
+    flex: 1;
+    min-width: 220px;
+}
+
+/* LOGO */
+.footer-logo {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+
+/* TEXT */
+.footer-col p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+/* QUICK LINKS */
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #f59e0b;
+}
+
+.footer-col i {
+    margin-right: 10px;
+    font-size: 18px;
+    color: #f59e0b;
+}
+.footer-link{
+    display: inline-block;
+    margin-right: 17rem;
+    flex-wrap: wrap;
+
+    
+}
+/* SOCIAL ICONS */
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons i {
+    margin-right: 12px;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.social-icons i:hover {
+    color: #f59e0b;
+}
+
+/* HOURS SPAN ALIGN */
+.footer-col span {
+    float: right;
+    color: #fff;
+}
+
+/* BOTTOM */
+.footer-bottom {
+    margin-top: 40px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+}
+
+.footer h4 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-col span {
+        float: none;
+        display: block;
+        margin-top: 5px;
+    }
+}

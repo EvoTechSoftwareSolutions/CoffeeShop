@@ -1,0 +1,56 @@
+.menu-container{
+    text-align: center;
+    padding: 100px 8%;
+    background-color: #1C1917;
+    height: 70vh;
+}
+.menu-container h1{
+    font-size: 40px;
+    color: #fff;
+    margin-top: 9rem;
+    font-weight: bold;
+}
+.menu-container p{
+    color: #A8A29E;
+    font-size: 18px;
+    margin-top: 1rem;
+}
+
+
+/* MENU CATEGORIES */
+.menu-categories {
+    text-align: center;
+    margin: 40px 0;
+    
+    
+}
+
+.category {
+    padding: 10px 25px;
+    margin: 5px;
+    border-radius: 30px;
+    border: none;
+    background: #ddd;
+    cursor: pointer;
+    transition: 0.3s;
+    
+}
+
+.category.active {
+    background: #b45309;
+    color: white;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product {
+    background: #f4f4f4;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+}
