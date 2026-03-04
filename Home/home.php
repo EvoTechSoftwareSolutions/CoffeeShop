@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../_Component/navigation.css">
     <link rel="stylesheet" href="../_Component/common.css">
     <link rel="stylesheet" href="../_Component/footer.css">
+    <link rel="stylesheet" href="../_Component/responsive-base.css">
     <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -28,8 +29,8 @@
         brewed to perfection in the heart of the city.
     </p>
         <div class="hero-buttons">
-            <a href="#menu">View Menu</a>
-            <a href="#contact">Our Story</a>
+            <a href="../Menu/menu.php">View Menu</a>
+            <a href="../About/about.php">Our Story</a>
         </div>
     </div>
     <div class="hero-image"></div>
@@ -120,7 +121,7 @@
     </div>
 
     <div class="view-menu-button">
-        <a href="#menu">View Full Menu</a>
+        <a href="../Menu/menu.php">View Full Menu</a>
     </div>
 </section>
 
@@ -133,10 +134,11 @@
         <h2 class="section-title">More Than Just Coffee</h2>
         <p class="section-description">We believe that a coffee shop should be a sanctuary. A place where you can pause, reflect, and connect. Since opening our doors, we've been dedicated to creating a warm, welcoming space for our community.</br>Our beans are ethically sourced from small farms, and every cup is brewed with precision and care by our passionate baristas.</p>
         <div class="our-story-button">
-        <a href="about.html">Read Our Story</a>
+        <a href="../About/about.php">Read Our Story</a>
         </div>
     </div>
 </section>
+<script src="../_Component/navigation.js"></script>
 <?php include '../_Component/footer.html'; ?>
 </body>
 
